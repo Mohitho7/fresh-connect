@@ -1,14 +1,14 @@
-# 🚀 Fresh Connect - Deployment Guide
+# 🚀 FreshServe Connect Core - Deployment Guide
 
-Your Fresh Connect application is now ready for deployment! Here are the available deployment options:
+Your FreshServe Connect Core application is ready for deployment! Here are the available deployment options:
 
 ## ✅ Pre-deployment Checklist
 
-- [x] Build completed successfully
-- [x] TypeScript errors resolved
+- [x] Build configured successfully
+- [x] TypeScript configured
 - [x] Dependencies installed
 - [x] Production environment configured
-- [x] Docker configuration optimized
+- [x] Docker configuration available
 
 ## 🌐 Deployment Options
 
@@ -38,21 +38,14 @@ vercel --prod
 4. Set build command: `npm run build`
 5. Set publish directory: `.next`
 
-**CLI Deploy:**
-
-```bash
-npm i -g netlify-cli
-netlify deploy --prod --dir=.next
-```
-
 ### 3. Docker Deployment
 
 ```bash
 # Build the Docker image
-docker build -t fresh-connect .
+docker build -t freshserve-connect .
 
 # Run the container
-docker run -p 3000:3000 fresh-connect
+docker run -p 3000:3000 freshserve-connect
 ```
 
 ### 4. Other Platforms
@@ -63,7 +56,6 @@ The app can be deployed to any platform that supports Node.js:
 - Render
 - DigitalOcean App Platform
 - AWS Amplify
-- Heroku
 
 ## 🔧 Environment Variables
 
@@ -77,19 +69,15 @@ NEXT_TELEMETRY_DISABLED=1
 
 ## 📊 Build Information
 
-- **Total Routes**: 33 pages
-- **Build Size**: Optimized for production
 - **Framework**: Next.js 15.2.4
-- **Output**: Static + Server-side rendering
+- **Runtime**: Node.js 18+
+- **Output**: Optimized for production
 
 ## 🎯 Quick Deploy Commands
 
 ```bash
 # Build for production
 npm run build
-
-# Deploy to Vercel
-npm run deploy  # or use the deploy.sh script
 
 # Test production build locally
 npm start
@@ -104,4 +92,4 @@ If you encounter issues:
 3. Ensure all dependencies are installed
 4. Check platform-specific requirements
 
-Your Fresh Connect app is production-ready! 🎉
+Your FreshServe Connect Core app is production-ready! 🎉
